@@ -6,8 +6,7 @@
       (ex-> std:vector<User> users)
 + private > protected > public 순으로 정의
 ```cpp
-class {Class_Name}
-{
+class {Class_Name} {
     private:
         {자료형} {_변수명};
 
