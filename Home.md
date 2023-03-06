@@ -8,5 +8,6 @@
 
 # Rules
 + [Coding Convention](https://github.com/42-irc/ft_irc/wiki/Coding-Convention)
++ [Git Convention](https://github.com/42-irc/ft_irc/wiki/Git-Convention)
 # Design
 + [플로우 차트](https://www.figma.com/file/VCCnJmfoXac2rxYNMvW1Lv/ft_irc?node-id=0%3A1&t=bqoM15gt5f5KtnZM-1)
