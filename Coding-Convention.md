@@ -18,6 +18,8 @@ class {Class_Name}
 # tab
 탭을 사용한 들여쓰기: size 4
 
+
+# Command class의 자식 클래스 규칙
 ```cpp
 Command class 자식들
 {
